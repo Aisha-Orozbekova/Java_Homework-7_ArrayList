@@ -11,7 +11,10 @@ public class Task6 {
             numbers.add(in.nextInt());
         }
         for (int i = n -1; i >= 0; i--){
-            System.out.println(numbers.get(i -1));
+            System.out.print(numbers.get(i));
+            if (i > 0) {
+                System.out.print(" ");
+            }
         }
     }
 }
